@@ -1,0 +1,3 @@
+<?php
+require_once '../config.php';requireAdmin();
+header('Content-Type: text/csv; charset=utf-8');header('Content-Disposition: attachment; filename=quiz-results-'.date('Y-m-d').'.csv');$out=fopen('php://output','w');fputcsv($out,['Student Name','College Name','Phone Number','Score','Percentage','Correct','Wrong','Time Taken (seconds)','Status','Submitted At']);$rows=$pdo->query('SELECT s.student_name,s.college_name,s.phone_number,r.score,r.percentage,r.correct_answers,r.wrong_answers,r.time_taken,r.status,r.created_at FROM results r JOIN students s ON s.id=r.student_id ORDER BY r.score DESC,r.time_taken ASC')->fetchAll();foreach($rows as $row)fputcsv($out,$row);fclose($out);exit;

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login page for the AI Web Development Quiz 2026.">
+    <title>AI Web Development Quiz 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="quiz-page d-flex align-items-center justify-content-center py-5">
+        <div class="background-orb orb-one"></div>
+        <div class="background-orb orb-two"></div>
+
+        <section class="login-card" aria-labelledby="quiz-title">
+            <div class="text-center mb-4">
+                <div class="quiz-icon mx-auto mb-3" aria-hidden="true">
+                    <i class="bi bi-patch-question-fill"></i>
+                </div>
+                <p class="eyebrow mb-2"><i class="bi bi-stars me-1"></i> Welcome, future developer</p>
+                <h1 id="quiz-title">AI Web Development<br>Quiz <span>2026</span></h1>
+                <p class="subtitle mb-0">Enter your details to begin the challenge.</p>
+            </div>
+
+            <form id="quizLoginForm" novalidate>
+                <div class="mb-3">
+                    <label for="studentName" class="form-label">Student Name</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                        <input type="text" class="form-control" id="studentName" name="studentName" placeholder="Enter your full name" autocomplete="name" required>
+                    </div>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="collegeName" class="form-label">College Name</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-building"></i></span>
+                        <input type="text" class="form-control" id="collegeName" name="collegeName" placeholder="Enter your college name" required>
+                    </div>
+                    <div class="invalid-feedback">Please enter your college name.</div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="phoneNumber" class="form-label">Phone Number</label>
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-telephone-fill"></i></span>
+                        <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" placeholder="Enter your 10-digit phone number" inputmode="numeric" autocomplete="tel" required>
+                    </div>
+                    <div class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+                </div>
+
+                <button type="submit" class="btn btn-start w-100">
+                    <span>Start Quiz</span><i class="bi bi-arrow-right-circle-fill"></i>
+                </button>
+            </form>
+
+            <p id="formSuccess" class="success-message text-center mb-0" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
